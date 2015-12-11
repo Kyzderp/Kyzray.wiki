@@ -20,6 +20,9 @@ Toggles the display of the box around the area searched in. If enabled, a red wi
 #####/kr reload#####
 I almost never use this, not sure why I even added it. It just does the same thing as running the /kr &lt;block&gt; command again. Since the xray area does not move with your person (it only calculates once!), you must reload or run the /kr &lt;block&gt; command again if you move, in order to search again at your new position.
 
+#####/kr dist &lt;#&gt;#####
+Sets the distance to see through, in blocks. The key to use the see through feature can be found in Options &gt; Controls.
+
 #####/kr lag#####
 This is the fun one! This helps look for possible lag sources due to falling water spreading out at the bottom. All it searches for is the 'L'-shape consisting of water blocks, then highlights the bottom block in red, the direction it's spreading out in blue, and also all the water above the red to show how tall the water is falling from.
 
